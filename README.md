@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hi there 👋 I'm Joanna!
 
+🎓 Learning data analytics and visualization  
+💻 Tools: Excel | SQL | Power BI  
+📊 Building a portfolio of analytical projects  
 <!--
 **Joannak-works/joannak-works** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
